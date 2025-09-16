@@ -1,0 +1,42 @@
+Bagian A
+1.
+a.) Nama class "2number" tidak bisa dipakai sebagai nama kelas karena nama kelas wajib diawali huruf, bukan angka.
+b.) Nama kelas tidak boleh mengandung spasi, jadi kata-kata harus digabung, misalnya jadi satu kata atau menggunakan format huruf besar di awal kata.
+c.) Nama kelas juga tidak boleh menggunakan keyword Java (seperti class, int, dll). Kalau terpaksa mirip, bisa gunakan huruf kapital di awal untuk membedakan.
+
+2.
+a.) statusAktifKuliah
+b.) IPKsemesterlalu
+c.) JumlahSKS
+
+3. Jika nama class dan nama file tidak sama persis (huruf besar kecil pun dihitung), maka file tidak akan bisa dijalankan. Hal ini karena Java bersifat case sensitive.
+
+
+Bagian B
+
+1. Perbedaan double dan int:
+- double bisa menyimpan angka desimal.
+- int hanya menyimpan angka bulat.
+
+2. Data loss paling besar terjadi pada konversi milidetik ke detik
+Waktu Awal (Milidetik): 7890.323
+Waktu setelah dikonversi (detik): 78
+data loss:90.323
+
+3. Jika kita memasukkan angka lebih besar dari kapasitas byte (misalnya 300), maka akan error/overflow. Karena byte hanya bisa menyimpan nilai dari -128 sampai 127.
+
+4. Konversi Rupiah ke Dollar adalah yang paling rawan salah, karena:
+* Perhitungan uang butuh ketelitian tinggi.
+* double memiliki batas presisi, jadi angka bisa otomatis dibulatkan.
+* Akibatnya hasil perhitungan bisa meleset sedikit.
+
+Bagian C
+
+1. Pemakaian Scanner :
+ nextLine() → input teks lengkap (nama, NIM).
+ nextInt() → input bilangan bulat (umur).
+ nextDouble() → input angka desimal dengan presisi (IPK).
+ nextFloat() → input angka desimal sederhana (tinggi badan).
+ nextBoolean() → input pilihan true/false (status aktif).
+
+2. Kalau pengguna memasukkan nilai di luar ketentuan (0–100), maka program akan terus mengulang dan meminta input ulang. Program tidak akan lanjut ke tahap berikutnya sebelum nilai yang dimasukkan benar, sehingga proses akan berhenti di bagian itu saja sampai input valid dimasukkan.
